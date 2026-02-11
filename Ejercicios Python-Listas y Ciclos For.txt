@@ -1,0 +1,45 @@
+players_name=["Serena Williams","Lionel Messi", "Michael Phelps","Usain Bolt","Roger Federer","Cristiano Ronaldo"]
+sports=["Tenis","Soccer","Swimming","Athletics","Tenis","Soccer"]
+achievements=["23 Grand Slams","7 Ballon D'Ors","23 Gold Medals","8 Gold Medals","23 Grand Slams", "5 Ballon D'Ors"]
+numeros = [int(x.split()[0]) for x in achievements]
+for i in range(len(players_name)):
+    if sports[i]!='Soccer' and numeros[i]<10:
+        print("El jugador con menos de 10 logros y que no juega soccer es: ", players_name[i])
+    else:
+        print("No hay jugador con menos de 10 logros")
+
+players_name=["Serena Williams","Lionel Messi", "Michael Phelps","Usain Bolt","Roger Federer","Cristiano Ronaldo"]
+sports=["Tenis","Soccer","Swimming","Athletics","Tenis","Soccer"]
+achievements=["23 Grand Slams","7 Ballon D'Ors","23 Gold Medals","8 Gold Medals","20 Grand Slams", "5 Ballon D'Ors"]
+list_logros=[int(logros.split()[0]) for logros in achievements]
+for i in range(len(sports)):
+    if sports[i]=="Tenis" and list_logros[i]==20:
+        print(f"El jugador es {players_name[i]} practica el {sports[i]} y tiene exactamente los {list_logros[i]} logros")
+
+ideas IA:
+
+# Datos originales
+achievements = ["23 Grand Slams","7 Ballon D'Ors","23 Gold Medals","8 Gold Medals","23 Grand Slams", "5 Ballon D'Ors"]
+
+print("=== SEPARAR NÚMEROS DE LOGROS ===\n")
+
+# Crear lista de números
+numeros_logros = []
+for logro in achievements:
+    # Encontrar el primer número (asumiendo que siempre está al inicio)
+    numero = int(logro.split()[0])
+    numeros_logros.append(numero)
+
+# Mostrar resultados
+print("Logros originales:")
+for i, logro in enumerate(achievements, 1):
+    print(f"{i}. {logro}")
+
+print("\nNúmeros extraídos:")
+print(numeros_logros)
+
+# También podemos mostrarlos pareados
+print("\nPareados:")
+for logro, numero in zip(achievements, numeros_logros):
+    print(f"'{logro}' → {numero}")
+

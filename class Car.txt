@@ -1,0 +1,22 @@
+class Car:
+    def __init__(self, max_speed, mileage,color='white'):
+        self.max_speed = max_speed
+        self.mileage = mileage
+        self.color=color
+        self.seats=None
+    def seat_capacity(self,seats):
+        self.seats=seats
+    def properties(self):
+        print("Propiedades del COCHE: ")
+        print("Color: ",self.color)
+        print("Velocidad máxima: ",self.max_speed)
+        print("Kilometraje: ",self.mileage)
+        print("Asientos: ",self.seats)
+
+Instancias:
+FastCar=Car('200kmph','0km')#Type your code here
+FastCar.seat_capacity(5)
+FastCar.properties()
+SlowCar=Car('180kmph','500km','Red')
+SlowCar.seat_capacity(4)
+SlowCar.properties()

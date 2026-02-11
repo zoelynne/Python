@@ -1,0 +1,11 @@
+with open('archivoEjemplo','a') as archivo:
+    archivo.write('\n Esta es la linea G')
+
+with open('archivoEjemplo','a') as archivo:
+    archivo.write('\n Esta es la linea H')
+
+with open('archivoEjemplo','a') as archivo:
+    archivo.write('\n Esta es la linea I')
+with open('archivoEjemplo','r') as archivo:
+    contenido = archivo.read()
+    print(contenido)
