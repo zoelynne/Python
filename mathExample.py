@@ -10,3 +10,6 @@ try:
     print(complex_task(numero))
 except ValueError:
     print("Error, numero no valido")
+
+num=input("Ingresa un número: ")
+print(complex_task(num))
